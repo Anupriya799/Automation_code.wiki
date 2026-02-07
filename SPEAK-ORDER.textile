@@ -1,0 +1,612 @@
+**# Project Release Note**
+
+Document Management Information
+
+* Abstract : These Release Notes cover the Speak Order Business and User applications, for both mobile and web platforms.
+* Version : 1.5.3
+* Date : 25.06.2025
+* Author : Anupriya M
+
+**INTRODUCTION**
+
+Speak Order is a smart voice-based ordering system available as both a mobile application and a web platform. It supports Arabic and English languages and is designed for end-users (customers) to place orders using their voice, and for business users (sellers) to receive, manage, and track those orders efficiently.
+Users can simply speak their order through the app or upload a voice file, and the system will intelligently convert the speech into text, extract item names and quantities, and submit the order to the selected business. Business users get real-time alerts with the voice and text of each order, allowing for fast and accurate processing.
+
+**User Application (Customer)**
+
+* User registration and login
+* Language selection: Arabic / English
+* Voice ordering using:
+* Live microphone input
+* Audio file upload
+* Automatic extraction of item names and quantities
+* Manual review and confirmation of order
+* Order history with status tracking
+* Reorder from past orders
+* Option to cancel pending orders
+* Push notifications for order updates
+* View extracted order summary before submission
+
+**Business Application**
+
+* Business registration and login
+* Real-time voice order reception
+* View and play incoming audio orders
+* See auto-extracted text with item names and quantities
+* Accept or reject incoming orders
+* Update order status: Preparing, Ready, Delivered, etc.
+* View order history and current queue
+* Product catalog management (items, prices, stock)
+* For new orders and status changes
+* Download or replay original audio for clarification
+* Dashboard to monitor daily order flow
+
+**ACCESS DETAILS**
+
+URL Business and User : https://app-stg.speakorder.in/
+
+**FEATURES INCLUDE**
+
+_**Registration of Customer**_
+
+The Speak Order mobile application allows users to register as both a Business User and a Customer using the same WhatsApp number and email address. Upon launching the app, users are guided through a friendly onboarding experience where they can enter their mobile number, choose the type of registration, and proceed through a simple verification and profile setup flow.
+
+* Application Launch and Customer Registration Flow :
+* User launches the Speak Order mobile application.
+* The launch screen displays:
+* "Speak Order" heading with the application icon
+* A “Get Started” welcome message
+* One text field to enter the WhatsApp number
+* A country code picker is available for international users to select the correct code.
+* Once the mobile number is entered, two buttons become enabled:
+* Register as Business User
+* Register as Customer
+* A welcome message appears: “Welcome to Speak Order”
+* The user taps on “Register as Business User”, which navigates them to the OTP Verification page.
+* On the OTP page:
+* The user enters the received OTP
+* Clicks on the “Validate” button
+* Upon successful OTP verification, the app navigates to the Create Customer Page (which also includes business setup options).
+* On this page:
+* The user uploads a profile image
+* Fills in the required fields:
+* Name
+* Mobile Number
+* Email
+* In the Business section, the user selects one of two options:
+* Existing Business
+* New Business
+* Then the user provides:
+* Business Name
+* Passcode (for secure access)
+* Finally, the user taps the “Save” button to complete registration.
+* After successful registration and saving the profile, the app automatically navigates back to the launching page.
+* On this screen, the WhatsApp mobile number previously entered will now be pre-filled in the first text field.
+* A second password field is displayed below it for entering the passcode created during registration.
+* Two buttons are shown below the fields:
+* Register as Business User
+* Login as Customer
+* If the user wants to access the customer application, they can enter the password in the password field.
+* After entering the password, the user taps on “Login as Customer”.
+* The app verifies the credentials and grants access to the Customer Application interface, where the user can begin placing voice-based orders.
+
+*Customer Home Page*
+
+The Customer Home Page in the Speak Order application provides a centralized interface for managing and tracking interactions with business users. It features a top navigation bar with the customer’s profile and business identity, a powerful search and filter system to find and track orders with businesses, and quick navigation options for accessing core features like the homepage and approvals.
+
+* After logging in, the user is navigated to the Customer Home Page.
+* At the top bar, the customer profile icon is visible on the left side.
+* Next to the profile icon, the customer's business name is displayed.
+* On the right side of the top bar, a notification button is present to view alerts and updates.
+* Just below the top bar, a search field is available where the user can search for any registered Business User by name or keyword.
+* Under the search bar, filter options are displayed horizontally to categorize orders:
+# All
+# Unread
+# Accepted
+# Declined
+# Pending
+* Based on the selected filter, the corresponding list of business responses or order status is shown to the user.
+* At the bottom of the page, two navigation buttons are always available:
+# Home – to return to the main page.
+# Approval – to view order approval statuses or manage pending actions.
+
+*Registration of Business User*
+
+The Speak Order mobile application allows users to register as both a Business User and a Customer using the same WhatsApp number and email address. Upon launching the app, users are guided through a friendly onboarding experience where they can enter their mobile number, choose the type of registration, and proceed through a simple verification and profile setup flow.
+
+* Application Launch and Customer Registration Flow :
+* User launches the Speak Order mobile application.
+* The launch screen displays:
+* "Speak Order" heading with the application icon
+* A “Get Started” welcome message
+* One text field to enter the WhatsApp number
+* A country code picker is available for international users to select the correct code.
+* Once the mobile number is entered, two buttons become enabled:
+* Register as Business User
+* Register as Customer
+* The user launches the app and enters their WhatsApp mobile number on the start screen.
+* The user clicks on the "Register as Business User" button.
+* The app navigates to the OTP Verification screen, where the user enters the OTP received on their number.
+* After entering the OTP, the user clicks the “Validate” button.
+* The app navigates to the Create Business User Details page.
+* On this page, the user uploads a profile image, enters their name, and confirms their mobile number.
+* Under the Business section, the user chooses between:
+* Existing Business
+* New Business
+* The user then enters the Business Name and sets a password (passcode).
+* Upon clicking the "Save" button, the app navigates back to the Launch Page.
+* Here, the registered mobile number is pre-filled. The user must enter the password again.
+* The user then clicks on "Business – Waiting for Approval".
+* At this stage, a verification email is sent to the registered email ID.
+* If the business is newly registered, the email subject mentions: "Business Registration Submitted – Complete Payment".
+* Inside the email, the user clicks on the "Choose Plan" button.
+* This opens the Speak Order Plan Selection Page.
+* The plan page displays:
+* Heading: "Speak Order"
+* Business details: Name, Email, Address, Mobile Number
+* Below that, under "Choose Your Plan", three plan options are shown:
+* Pay As You Go
+* Prepaid Bundle
+* Subscription Plan
+* Each plan card shows the plan details, price, and a "Select Plan" button.
+* The user can only select one plan at a time.
+* When the user clicks "Select Plan", that card gets highlighted, and the Order Summary is displayed below.
+* Under the summary, a "Payment" button appears.
+* The user clicks the Payment button and proceeds with the transaction.
+* Once the payment is completed, a confirmation email is sent to the user.
+* Now, the Business User can successfully log in to the Speak Order app and start using it.
+
+*Launch Page*
+
+* Text field for WhatsApp mobile number
+* Country code selector
+* Options: Register as Business User / Register as Customer
+* After registration, also shows "Login as Customer" and "Business – Waiting for Approval"
+
+*OTP Verification*
+
+* Field to enter the OTP sent to the mobile number
+* "Validate" button to proceed
+
+*Create Business User Page*
+
+* Upload Profile Image
+* Enter:
+* Full Name
+* Mobile Number
+* Email
+* Choose Business Type: Existing / New
+* Enter Business Name
+* Create a Passcode
+* Click "Save"
+
+*Verification Mail*
+
+* Subject: "Business Registration Submitted – Complete Payment"
+* Contains a "Choose Plan" button
+
+*Plan Section Page*
+
+* Heading: "Speak Order"
+* Displays:
+* Business Name
+* Email
+* Address
+* Mobile Number Under "Choose Your Plan", available plans:
+* Pay As You Go
+* Prepaid Bundle
+* Subscription Plan
+* Each with:
+* Details
+* Amount
+* Select Plan button
+* Once selected:
+* Plan Card is highlighted
+* Order Summary is shown
+* "Proceed to Checkout" button becomes visible
+* After payment: Completion Email is sent
+* The user logs in and navigates to the home page.
+
+*User-to-Business Communication and Voice Order Processing Flow*
+
+* In the search panel, the user can search for any registered business user.
+* When the business user appears in the search result, a “Send” button is displayed next to their name.
+* The user clicks the “Send” button to send a connection/request to the business user.
+* On the Business User Application, under the “Approval” section, there are two tabs:
+* Business
+* Customer
+* Under the “Customer” tab, the request sent by the user will be visible.
+* The business user reviews the request and clicks “Approve”.
+* Once approved, the user receives a notification confirming the approval.
+* The “Send” button in the user's view changes to a “Chat” button.
+* When the user clicks on “Chat”, the Chat Screen opens.
+* On the User Home Page, if the “All” filter is selected, a list of connected business users appears.
+* Clicking on any business user’s name in this list also navigates to the chat screen.
+* On the Chat Screen:
+* The business user’s name is displayed at the top.
+* A tooltip button is also available on the top bar.
+* There are four filter buttons:
+* All
+* Accepted
+* Pending
+* Declined
+* In the chat input area:
+* There is a text field for typing messages.
+* A file attachment button to send documents or images.
+* A language toggle button to switch between Arabic and English.
+* An audio button to record voice messages or give voice-based orders.
+* The user clicks the audio button and begins speaking the list of items they wish to order.
+* Below the input area, two buttons are displayed:
+* Send as Chat
+* Send as Order
+* Once the user finishes speaking, they click “Send as Order” to submit the voice order.
+* After submission:
+* The audio clip appears in the chat.
+* A “Transcript” option is shown.
+* Clicking on “Transcript” reveals:
+* The extracted items and quantities.
+* The language used in the audio.
+* Below the transcript, a button labeled “Check and Confirm Order” is displayed.
+* When clicked, three action buttons appear:
+* Add Item
+* Confirm
+* Retry
+* The user can:
+* Click “Add Item” to include more products.
+* Click “Retry” to re-record the order.
+* Click “Confirm” to submit the final order.
+* Each chat message also includes Like and Dislike buttons for feedback.
+* When the user clicks “Confirm”, the order status becomes “Pending”.
+* The business user receives the order in their application.
+* On the business side, the order card contains two buttons:
+* Accept
+* Reject
+* When the business user clicks “Accept”, the order status for the customer changes to “Accepted By [Business Name]”.
+* The business user can then assign the order to a salesman.
+* On the top bar of the chat screen, there is an “Assign Salesman” button.
+* Clicking on this opens the Salesman List.
+* The business user selects a salesman and clicks “Assign”.
+* A confirmation message appears: “Salesman Assigned Successfully”.
+
+*Business User Application Side Panel*
+
+*Profile*
+
+* The user clicks on the Profile button, and a profile panel or screen opens.
+* At the top bar, the heading “Profile” is displayed along with a tooltip/help icon.
+* The screen shows the user’s profile image and name, along with an “Edit” button next to the name.
+* When the user clicks the “Edit” button, the app navigates to the Edit Profile screen.
+* On the Edit Profile screen, the user can modify fields like:
+* Name
+* Address
+* After making changes, the user clicks the “Save” button.
+* A confirmation message appears asking to confirm the update.
+* When the user clicks “Confirm”, the updated data is saved and reflected in the profile.
+
+*Side Panel Profile Information*
+
+* In the side panel of the profile screen, various details are displayed:
+* Email: Shows the registered email ID (read-only, not editable)
+* Mobile Number: Displays the registered mobile number (read-only)
+* Location: Shows the current location details (read-only)
+* Business Name: Displays the business name along with a verified badge
+* Joined Date: Shows the date the user joined (read-only)
+
+*Business Category*
+
+* Displays current categories with an “Edit” button
+* When the user clicks the “Edit” button next to Business Category, they are taken to the Edit Business Categories screen.
+* At the top of this screen, the currently selected categories are shown.
+* Below that, a list of available categories is displayed.
+* The user can select additional categories or modify the selection.
+* After choosing the desired categories, the user clicks the “Save” button.
+* The updated business categories are saved and shown in the profile section.
+
+*Subscription Status*
+
+* The user clicks on the “Subscription Status” button.
+* The app navigates to a new screen with the heading “Subscription Status” at the top.
+* The screen displays the business profile image and business name, along with an “Active” badge indicating the current subscription status.
+* A minute usage progress bar is shown, visually indicating how much of the allocated minutes have been used.
+* Just below the progress bar, the exact percentage of minutes used is displayed (e.g., “75% Used”).
+* Additional subscription details are shown on the page, including:
+* Plan Start Date
+* Remaining Minutes
+* Number of Pending Invoices
+* At the bottom of the screen, a “Cancel Subscription” button is available.
+* When the user clicks the “Cancel Subscription” button, a confirmation message appears asking if they are sure about the cancellation.
+* Upon confirming, the subscription is successfully cancelled, and the status is updated accordingly.
+
+*Unit of Measurement*
+
+* The user navigates to the Units Management section, which displays a list of available units.
+* When the user is ordering any item, the unit mentioned during the voice order must match one of the units listed here.
+* If the user mentions a unit not present in this list, the system will not recognize or process it.
+* The Units Table contains the following columns:
+* Number
+* Short Code
+* Description
+* Variant
+* An “Add New Unit” button is available on the page.
+* When the user clicks “Add New Unit”, two options are shown:
+* Import Excel
+* Add New
+* If the user selects “Import Excel”, it navigates to the Items Page.
+* On the Items Page, there is an “Add” button.
+* When the user clicks the “Add” button, the system opens the File Manager, allowing the user to select and upload an Excel file containing unit data.
+* Alternatively, the user can click the “Add New” button to manually add a unit.
+* When clicking on “Add New”, the system opens the Add New Unit screen.
+* This screen contains three text fields:
+* Short Code
+* Description
+* Variant
+* After filling in the details, the user clicks the “Add Unit” button.
+* The new unit is then saved and updated in the Units Table, making
+* The new unit is then saved and updated in the Units Table, making it available for future order recognition.
+
+*Item Master*
+
+The Item Master section manages all the items that can be ordered by customers through the Speak Order platform. It provides a searchable and editable list of products along with their pricing and unit of measure (UoM). Users can search for items by name or code, import item lists through Excel, or manually add new items using a simple form. Every item listed here is available to customers for voice-based ordering.
+At the top of the page, a search panel is present.
+Users can search items either by Name or Code.
+* The Items Table below displays the following columns:
+* Number
+* Item Name
+* Price
+* UoM (Unit of Measure)
+* Edit
+* Delete
+* Decimal Quantity (if applicable)
+* At the bottom of the page, an “Add Item” button is available.
+* When the user clicks the “Add Item” button, two options appear:
+* Import Excel
+* Add New
+* If the user clicks on “Import Excel”:
+* The app navigates to the Items Page.
+* An “Add” button is present on this page.
+* Clicking the “Add” button opens the File Manager, where the user can select and upload an Excel file containing item data.
+* If the user clicks “Add New” instead:
+* A form appears with four input fields:
+* Code
+* Name
+* Price
+* UoM (as a dropdown)
+* After entering the item details, the user clicks the “Save” button.
+* The newly added item is then updated in the item list table.
+* All items listed in the Item Master are now available for customers to order through voice or text-based input in the Speak Order system.
+
+*Customer Item Mapping*
+
+* The Customer Item Mapping section is used to manage frequently ordered items by each customer.
+* A “Map Customer” button is available on this screen.
+* When the user clicks the “Map Customer” button, it navigates to the Items Page.
+* On the Items Page, there is an “Add” button available.
+* Clicking the “Add” button opens the File Manager, where users can upload a file containing customer-specific item mappings.
+* This mapping helps the system to prioritize the customers frequently ordered items during voice recognition.
+* When a customer sends a voice order, the system first checks the mapped item list for that customer.
+* If the requested item is not found in the mapped list, only then the system searches the global Item Master list.
+* This approach improves accuracy and speed in order recognition by prioritizing customer-specific preferences.
+* The mapped item list ensures better personalization and quicker order processing for returning or regular customers.
+
+*Synonyms*
+
+* The Synonyms section is designed to handle regional or alternative names for items listed in the Item Master. Since customers from different regions may
+* refer to the same item using different names, this feature ensures accurate voice recognition and order mapping regardless of the term used.
+* A search panel is available at the top, allowing users to search by item name or code.
+* The synonyms list displays:
+* Item Name (as listed in the Item Master)
+* Synonym Name(s) (alternative names for the item)
+* If an item in the Item Master has one or more synonym names, they are stored and managed in this section.
+* When a customer places an order using any of the stored synonym names, the system automatically maps it to the correct item in the Item Master.
+* This feature ensures accurate ordering even when:
+* Customers use region-specific or local terms.
+* One item has multiple commonly used names.
+* The synonyms database enhances the flexibility and voice understanding accuracy of the platform, making it more user-friendly for diverse customer bases.
+
+*Approved Customers*
+
+* This section displays a list of all customers approved by the business user within the Speak Order platform.
+* A search panel is available at the top, allowing the business user to search for customers by name.
+* The list displays each approved customer’s profile image and name, making it easy to identify individuals.
+* A dropdown (Down) button is present at the top, which offers file-related actions.
+* The entire customer list can be downloaded by clicking the download option in this dropdown. This generates a file containing all approved customer details.
+* This section allows business users to quickly view, search, and export their customer base for communication, recordkeeping, or analysis purposes.
+
+*Business User*
+
+* This section displays a list of business user accounts created under the same business name.
+* It helps track and manage multiple users associated with one business entity.
+* The list includes:
+* User Name
+* Email ID of each associated business user.
+* During Business User Registration, the user is asked to choose between:
+* Existing Business
+* New Business
+* If the user selects “Existing”, the system sends a request to the original (first) business account registered with that business name.
+* This request appears in the Home Page under the Approval section.
+* The Approval section contains two tabs:
+* Business
+* Customer
+* The request to join the same business is shown under the Business tab.
+* The original business user can review and approve or reject the request.
+* Once approved, the new user is allowed to create and operate under the same business name.
+* The newly approved user’s details will then be displayed in this section, ensuring visibility of all associated accounts.
+* This structure supports multi-user access for one business while keeping centralized control and approval-based access.
+
+*Blocked User*
+
+* This section displays a list of all customers or business users that have been blocked by a business user.
+* It includes any customer accounts or other business accounts that were manually blocked by the current business user.
+* The list provides an overview of:
+* Blocked User Names
+* Account Type (Customer or Business)
+* Possibly their email or contact details for reference
+* Blocking a user restricts them from:
+* Sending messages
+* Placing orders
+* Interacting with the business account in any way
+* This feature helps businesses maintain control over their communication and order flow, especially in cases of misuse, spam, or untrusted users.
+* The list ensures transparency and accountability by keeping track of all blocked profiles.
+
+*Active / Inactive*
+
+* The active/inactive status of a business user controls whether the business is visible to customers on the Speak Order platform.
+* When the “Active” button is turned ON, the business account is considered active:
+* Customers can search for and view this business.
+* The business appears in the search results when customers look for sellers.
+* When the “Active” button is turned OFF, the business account is inactive:
+* Customers will not see this business in search results.
+* The business is temporarily hidden from the customer interface.
+* This feature gives business users the flexibility to control their visibility to customers based on availability, operating hours, or business status.
+* It is especially useful during maintenance, temporary closures, or when managing high order volumes.
+
+*Settings*
+
+* The Application Settings section allows business users to manage key configurations that affect how they interact with customers and how the system responds to voice orders. These settings offer control over item handling, pricing visibility, and communication behavior.
+
+*Approve Non-Exist Items*
+
+* When this option is enabled, the system allows transcription of items even if they are not listed in the Item Master.
+* This is helpful when customers mention items not currently mapped or added.
+* Enabling this ensures the system still captures the request for review or manual processing
+
+*Show Price*
+
+* When this option is enabled, the item prices will be displayed to customers during order review or chat interaction.
+* If turned off, customers will not see item pricing information.
+
+*Customer Communication*
+
+* This setting controls the welcome message shown when a customer starts a new chat with the business.
+* A customizable welcome message can be added here, which is automatically sent at the beginning of the conversation.
+* This helps maintain professionalism and ensures consistent first-contact communication.
+
+*Change Language*
+
+* The Language Settings section allows users to choose their preferred language for using the Speak Order application. It ensures a localized and user-friendly experience for customers and business users from different regions.
+* The application currently supports the following languages:
+* English
+* Arabic
+* Urdu
+* When a user selects a language from the list, the entire application interface — including menus, buttons, labels, and messages — will instantly switch to the selected language.
+* This feature enhances accessibility and ensures that users can navigate and operate the application in the language they are most comfortable with.
+* It applies across both the mobile and web versions of the application.
+
+*Change Password*
+
+* This feature allows users to securely update their account password within the application.
+* When the user clicks on the password change/reset option, a field labeled “Enter Your New Password” appears.
+* Below the field, the system displays password instructions, such as:
+* Minimum character length
+* Use of uppercase, lowercase, numbers, or special characters (if required)
+* The user can enter a new password following the given guidelines.
+* After entering the password, the user clicks the “Save” button.
+* Upon saving, the new password is securely updated, and the user’s login credentials are refreshed.
+* A confirmation message may appear to inform the user that the password has been successfully changed.
+
+*Share*
+
+* The Share Button allows users to easily share the Speak Order application with others using supported sharing platforms.
+* When the user clicks the “Share” button, a list of supported sharing applications (such as WhatsApp, Gmail, Messages, etc.) is displayed.
+* The user can choose any of these apps to share a link or invite to download or access the Speak Order app.
+* This feature enables quick promotion and referrals directly from within the app, enhancing reach and user engagement.
+
+*Rate Us*
+
+* The "Rate Us" feature allows users to provide feedback on their experience with the Speak Order application through a star rating system.
+* When the user clicks on the “Rate Us” button, a star-based rating panel appears.
+* Users can select the number of stars (typically 1 to 5) to reflect their satisfaction level with the app.
+* This feature helps the development team gather user feedback and improve the app based on user experience.
+* In some versions, after rating, the user may also be redirected to the app store page to leave a public review (optional).
+
+*Log Out*
+
+* The “Log Out” button allows users to safely exit their account from the Speak Order application.
+* When the user clicks on the Log Out button, the current session is terminated, and the user is redirected to the login or launch screen.
+* This ensures account privacy and security, especially when accessing the app from shared or public devices.
+* Logging out prevents unauthorized access and ensures that personal or business data is protected until the user logs back in.
+
+*Delete Account*
+
+* The “Delete Account” option allows users to permanently remove their account from the Speak Order application.
+* When the user clicks on the “Delete Account” button, they are navigated to the Delete Account page.
+* On this page, a list of predefined reasons for account deletion is displayed.
+* The user must select one reason from the list to proceed.
+* After selecting a reason, the user clicks on the “Delete Account” button.
+* Once confirmed, the user’s account is permanently deleted, and all associated data is removed from the system.
+* A confirmation message or warning may appear to prevent accidental deletions.
+
+*Customer User Application Side Panel*
+
+* In the side panel of the profile screen, various details are displayed:
+# * Email: Shows the registered email ID (read-only, not editable)
+# * Mobile Number: Displays the registered mobile number (read-only)
+# * Location: Shows the current location details (read-only)
+# * Business Name: Displays the business name along with a verified badge
+# * Joined Date: Shows the date the user joined (read-only)
+# * Role : Shows the role of the user (Read-only)
+
+* Business Category
+# # Displays current categories with an “Edit” button
+# # When the user clicks the “Edit” button next to Business Category, they are taken to the Edit Business Categories screen.
+# # At the top of this screen, the currently selected categories are shown.
+# # Below that, a list of available categories is displayed.
+# # The user can select additional categories or modify the selection.
+# # After choosing the desired categories, the user clicks the “Save” button.
+
+*Change Language*
+
+* The updated business categories are saved and shown in the profile section.
+* The Language Settings section allows users to choose their preferred language for using the Speak Order application. It ensures a localized and user-friendly experience for customers and business users from different regions.
+* The application currently supports the following languages:
+* English
+* Arabic
+* Urdu
+* When a user selects a language from the list, the entire application interface — including menus, buttons, labels, and messages — will instantly switch to the selected language.
+* This feature enhances accessibility and ensures that users can navigate and operate the application in the language they are most comfortable with.
+* It applies across both the mobile and web versions of the application.
+
+*Change Password*
+
+* This feature allows users to securely update their account password within the application.
+* When the user clicks on the password change/reset option, a field labeled “Enter Your New Password” appears.
+* Below the field, the system displays password instructions, such as:
+* Minimum character length
+* Use of uppercase, lowercase, numbers, or special characters (if required)
+* The user can enter a new password following the given guidelines.
+* After entering the password, the user clicks the “Save” button.
+* Upon saving, the new password is securely updated, and the user’s login credentials are refreshed.
+* A confirmation message may appear to inform the user that the password has been successfully changed.
+
+*Share*
+
+* The Share Button allows users to easily share the Speak Order application with others using supported sharing platforms.
+* When the user clicks the “Share” button, a list of supported sharing applications (such as WhatsApp, Gmail, Messages, etc.) is displayed.
+* The user can choose any of these apps to share a link or invite to download or access the Speak Order app.
+* This feature enables quick promotion and referrals directly from within the app, enhancing reach and user engagement.
+
+*Rate Us*
+
+* The "Rate Us" feature allows users to provide feedback on their experience with the Speak Order application through a star rating system.
+* When the user clicks on the “Rate Us” button, a star-based rating panel appears.
+* Users can select the number of stars (typically 1 to 5) to reflect their satisfaction level with the app.
+* This feature helps the development team gather user feedback and improve the app based on user experience.
+* In some versions, after rating, the user may also be redirected to the app store page to leave a public review (optional).
+
+*Log Out*
+
+* The “Log Out” button allows users to safely exit their account from the Speak Order application.
+* When the user clicks on the Log Out button, the current session is terminated, and the user is redirected to the login or launch screen.
+* This ensures account privacy and security, especially when accessing the app from shared or public devices.
+* Logging out prevents unauthorized access and ensures that personal or business data is protected until the user logs back in.
+
+*Delete Account*
+
+* The “Delete Account” option allows users to permanently remove their account from the Speak Order application.
+* When the user clicks on the “Delete Account” button, they are navigated to the Delete Account page.
+* On this page, a list of predefined reasons for account deletion is displayed.
+* The user must select one reason from the list to proceed.
+* After selecting a reason, the user clicks on the “Delete Account” button.
+* Once confirmed, the user’s account is permanently deleted, and all associated data is removed from the system.
+* A confirmation message or warning may appear to prevent accidental deletions.
+
