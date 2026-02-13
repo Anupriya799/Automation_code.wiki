@@ -726,7 +726,7 @@ Filter Panel Actions (Bottom Buttons):
 •	Reset – Clears all entered filter details for new input
 •	Apply Filter – Filters the data based on the entered criteria
 
-DASHBOARD
+## DASHBOARD
 This section contains 4 graphical reports:
 
 1.	Daily Passcode Usage Statistics
